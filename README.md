@@ -111,3 +111,6 @@ globe-insight/
 
 ## License
 Created for educational and lab-work purposes. Data belongs to the respective API providers.
+
+## Live link
+https://global-insight-xi.vercel.app/
